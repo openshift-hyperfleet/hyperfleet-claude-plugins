@@ -21,6 +21,7 @@ REPOS=(
   "openshift-hyperfleet/hyperfleet-logger"
   "openshift-hyperfleet/hyperfleet-credential-provider"
   "openshift-hyperfleet/hyperfleet-infra"
+  "openshift-hyperfleet/hyperfleet-desire-store"
 )
 
 # Read the shared preset once per run. A failure is not fatal: repositories that
